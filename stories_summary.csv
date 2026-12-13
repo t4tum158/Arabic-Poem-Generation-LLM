@@ -1,0 +1,8 @@
+metric,base,finetuned
+stories,10,10
+length_ok_%,50.0,10.0
+mean_words,157.7,149.4
+mean_ratio_to_target,0.59,0.58
+has_title_%,100.0,60.0
+mean_paragraphs,5.5,9.7
+latin_letters_%,60.0,0.0

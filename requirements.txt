@@ -1,0 +1,11 @@
+# Python 3.12 (Google Colab). Versions installed by `pip install -U` in our notebooks, 12 Dec 2026.
+# A CUDA GPU with >= 15 GB (Colab T4) is needed for generation and training; app.py --demo runs on CPU.
+torch==2.15.0
+transformers==5.27.1
+accelerate==1.16.0
+bitsandbytes==0.51.0
+peft==0.22.0
+datasets==5.2.0
+pandas==3.1.2
+numpy==2.5.5
+gradio==6.33.0
